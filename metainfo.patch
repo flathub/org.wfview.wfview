@@ -1,19 +1,14 @@
----
- resources/org.wfview.wfview.metainfo.xml | 14 +++++++++++++-
- 1 file changed, 13 insertions(+), 1 deletion(-)
-
 diff --git a/resources/org.wfview.wfview.metainfo.xml b/resources/org.wfview.wfview.metainfo.xml
-index b2b10fd..40a6e92 100644
+index 23ba23a5..205f364d 100644
 --- a/resources/org.wfview.wfview.metainfo.xml
 +++ b/resources/org.wfview.wfview.metainfo.xml
-@@ -24,6 +24,18 @@
-     </screenshot>
+@@ -25,5 +25,18 @@
    </screenshots>
    <url type="homepage">https://wfview.org</url>
--  <url type="bugtracker">https://gitlab.com/eliggett/wfview/-/issues</url>
-+  <url type="bugtracker">https://github.com/wf-group/wfview/-/issues</url>
+   <url type="bugtracker">https://github.com/wf-group/wfview/issues</url>
 +  <url type="vcs-browser">https://github.com/wf-group/wfview</url>
 +  <releases>
++    <release version="3.0" date="2026-12-01"/>
 +    <release version="2.25" date="2026-09-27"/>
 +    <release version="2.24" date="2026-06-25"/>
 +    <release version="2.23" date="2026-05-29"/>
@@ -26,6 +21,3 @@ index b2b10fd..40a6e92 100644
 +  </releases>
    <content_rating type="oars-1.1"/>
  </component>
---
-libgit2 1.9.7
-
