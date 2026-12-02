@@ -90,8 +90,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/wf-group/wfview.git
-        tag: v2.25
-        commit: 098568546731aff25c7e9ea93c0f009eeee19137
+        tag: v3.0
+        commit: 70397ba964090258235a6c2d1f9c9b0170896b81
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
